@@ -1,0 +1,8 @@
+slack_sdk
+requests
+python-dotenv
+pandas
+numpy
+yfinance
+schedule
+matplotlib
